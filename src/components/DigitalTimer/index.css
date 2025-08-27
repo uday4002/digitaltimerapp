@@ -1,0 +1,146 @@
+/* Write your CSS here */
+.digital-timer-container {
+  background-image: linear-gradient(to right, #defafe, #cffcf1);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.digital-timer-heading {
+  color: #1e293b;
+  font-family: Roboto;
+  font-size: 28px;
+  font-weight: bold;
+}
+.time-background-image {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/digital-timer-elapsed-bg.png');
+  background-size: cover;
+  height: 300px;
+  width: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 40px;
+}
+.time-container {
+  border-radius: 60px;
+  height: 110px;
+  width: 110px;
+  padding: 10px;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-left: 48px;
+}
+.time {
+  font-size: 22px;
+  font-weight: bold;
+  color: #00d9f5;
+  font-family: Roboto;
+  margin-bottom: -20px;
+}
+.time-status {
+  color: #0f172a;
+  font-size: 18px;
+  font-family: Roboto;
+  font-weight: bold;
+}
+.start-reset-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.start-container {
+  display: flex;
+  align-items: center;
+}
+.icon {
+  height: 30px;
+  width: 30px;
+  margin-right: 8px;
+}
+.pause-container {
+  display: flex;
+  align-items: center;
+}
+.set-timer-limit {
+  color: #0f172a;
+  font-size: 20px;
+  font-family: Roboto;
+  text-align: center;
+}
+.buttons-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: -20px;
+}
+.time-button {
+  border-width: 0px;
+  background-color: transparent;
+  font-size: 20px;
+}
+.time-count {
+  background-image: linear-gradient(to right, #cffcf1, #00d9f5);
+  padding: 10px;
+  color: #1e293b;
+  font-size: 22px;
+  border-radius: 10px;
+  text-align: center;
+  width: 80px;
+  font-weight: bold;
+}
+.icons-button {
+  border-width: 0px;
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+}
+@media (min-width: 992px) {
+  .digital-timer-heading {
+    font-size: 45px;
+  }
+  .time-setup-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .time-gestures-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .time-background-image {
+    height: 500px;
+    width: 500px;
+  }
+  .time-container {
+    height: 180px;
+    width: 180px;
+    border-radius: 100px;
+  }
+  .time-status {
+    font-size: 32px;
+  }
+  .icon {
+    height: 50px;
+    width: 50px;
+  }
+  .start-container {
+    margin-right: 30px;
+  }
+  .set-timer-limit {
+    font-size: 28px;
+  }
+  .time-button {
+    font-size: 32px;
+  }
+  .time-count {
+    font-size: 28px;
+  }
+  .time {
+    font-size: 32px;
+  }
+}
